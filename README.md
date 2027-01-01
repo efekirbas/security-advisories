@@ -17,12 +17,6 @@ Each directory contains a structured advisory with technical details, impact, re
 | [CVE-2026-77703](https://www.cve.org/CVERecord?id=CVE-2026-77703) | HAVELSAN | Liman Render Engine | Strict SSH Host Key Verification Bypass | CWE-322 | 5.9 (Medium) | [Advisory](./advisories/2026/CVE-2026-77703/README.md) | [efek.me](https://efek.me/blog/havelsan-liman-and-sef-vulnerabilities) |
 | [CVE-2026-134553](https://www.cve.org/CVERecord?id=CVE-2026-134553) | Wiro AI | `@wiro-ai/wiro-mcp` | Unrestricted URL Fetch / SSRF in `upload_file` | CWE-918 | 5.3 (Medium) | [Advisory](./advisories/2026/CVE-2026-134553/README.md) | [efek.me](https://efek.me/blog/wiro-ai-mcp-server-side-request-forgery) |
 
-## Non-CVE Disclosures (2026)
-
-| Date | Vendor | Product | Vulnerability | Status | Advisory | Writeup |
-|---|---|---|---|---|---|---|
-| 2026-06-12 | xAI | Grok Web UI | HTML & Inline CSS Injection | Patched | [Advisory](./advisories/2026/grok-web-ui-html-injection/README.md) | [efek.me](https://efek.me/blog/grok-web-ui-html-injection-vulnerability) |
-
 ## Coordinated Disclosure Policy
 
 All vulnerabilities listed in this repository were reported privately to the respective vendors or maintainers first under coordinated disclosure and published only after remediation or vendor confirmation.
