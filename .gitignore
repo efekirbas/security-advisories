@@ -1,0 +1,6 @@
+# Generated local test artifacts
+cert.pem
+key.pem
+__pycache__/
+*.pyc
+.DS_Store
